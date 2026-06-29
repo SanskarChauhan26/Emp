@@ -14,7 +14,7 @@ public class EmpolyeeService {
 
     public EmpolyeeService() {
         // Sample data
-        employees.add(new Employee(1, "John Doe", "Engineering", 75000));
+        employees.add(new Employee(1, "John Doe", "Engineering", 275000));
         employees.add(new Employee(2, "Jane Smith", "Marketing", 65000));
         employees.add(new Employee(3, "Mike Johnson", "Sales", 70000));
     }
